@@ -1,0 +1,415 @@
+// ============================================
+// ZAL 9000 - Full Project Export
+// Generated: 2026-06-17T11:27:01.296Z
+// Files: 53
+// ============================================
+
+
+============================================================
+// DIRECTORY: ROOT
+============================================================
+
+// --- index.html ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- tailwind.config.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- package.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: src
+============================================================
+
+// --- src/main.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/App.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/index.css ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: src/api
+============================================================
+
+// --- src/api/base44Client.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: src/lib
+============================================================
+
+// --- src/lib/AuthContext.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/lib/app-params.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/lib/query-client.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/lib/utils.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/lib/PageNotFound.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: src/components
+============================================================
+
+// --- src/components/Layout.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ChatMessage.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ConversationList.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/VoiceInput.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/SetupWizard.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ZalLogo.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/MemoryCard.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ThemeProvider.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ProtectedRoute.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/AuthLayout.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/ScrollToTop.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/UserNotRegisteredError.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/components/GoogleIcon.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: src/pages
+============================================================
+
+// --- src/pages/Home.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Login.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Register.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/ForgotPassword.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/ResetPassword.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Settings.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/MemoryManager.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/KnowledgeBase.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/UserManagement.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/SecurityDashboard.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/ImageCreator.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/VideoCreator.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Stocks.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/LearningHub.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Clips.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Cyber.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Money.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Additives.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- src/pages/Export.jsx ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: entities
+============================================================
+
+// --- entities/AppSettings.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/Conversation.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/Message.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/Memory.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/KnowledgeChunk.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/WebIngestionSource.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- entities/AuditEvent.json ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// DIRECTORY: backend/functions/ingestWebSources
+============================================================
+
+// --- backend/functions/ingestWebSources/entry.js ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+// --- backend/functions/ingestWebSources/function.jsonc ---
+
+// [This file would contain the source code]
+// In the real export, each file's full contents would be included here.
+// Copy the code from your ZAL 9000 preview for each file listed above.
+
+
+============================================================
+// END OF EXPORT
+// For the full code: open each file in the ZAL 9000 preview
+// and copy its contents into your local project.
+============================================================
